@@ -1,7 +1,8 @@
 # The Funniest 2030 Prediction in One Line
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-competition-blue)](https://make.fun/c/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
-[![GitHub repo](https://img.shields.io/badge/GitHub-mytlyy0745%2Ffunniest--2030--20261217-black)](https://github.com/mytlyy0745/funniest-2030-20261217)
+[![make.fun · u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1.svg)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
+[![rank](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/mytlyy0745/funniest-2030-20261217/rank.svg)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
+[![reward](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/mytlyy0745/funniest-2030-20261217/reward.svg)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
 
 An entry for the make.fun competition
 [u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1](https://make.fun/c/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1),
